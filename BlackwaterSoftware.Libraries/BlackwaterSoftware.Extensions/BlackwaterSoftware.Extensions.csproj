@@ -1,9 +1,56 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
-  </PropertyGroup>
+    <PropertyGroup>
+        <!-- Framework -->
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+
+        <!-- NuGet package metadata -->
+        <PackageId>BlackwaterSoftware.Extensions</PackageId>
+        <Version>1.0.0</Version>
+        <Title>BlackwaterSoftware.Extensions</Title>
+        <Description>A collection of reusable C# extension methods for DateTime, date and time calculations, business days, calendar operations, and IEnumerable sequence manipulation.</Description>
+        <Authors>Thomas Donegan</Authors>
+        <Company>Blackwater Software</Company>
+        <Product>Extensions</Product>
+
+        <!-- Package documentation -->
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageTags>extensions;datetime;dates;times;business-days;calendar;enumerable;LINQ;utilities</PackageTags>
+
+        <!-- Package generation -->
+        <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+
+        <!-- Source repository -->
+        <RepositoryType>git</RepositoryType>
+        <!-- Add RepositoryUrl when your remote repository is available -->
+        <!-- <RepositoryUrl>https://github.com/your-org/your-repo</RepositoryUrl> -->
+
+        <!-- Build configuration -->
+        <Deterministic>true</Deterministic>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <!-- Debug symbols -->
+        <DebugType>portable</DebugType>
+        <IncludeSymbols>true</IncludeSymbols>
+        <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Include the README in the NuGet package -->
+        <None Update="README.md"
+              Pack="true"
+              PackagePath="\" />
+
+        <!-- Include XML documentation for IntelliSense -->
+        <None Update="$(OutputPath)$(AssemblyName).xml"
+              Pack="true"
+              PackagePath="lib/$(TargetFramework)/"
+              Visible="false" />
+    </ItemGroup>
 
 </Project>

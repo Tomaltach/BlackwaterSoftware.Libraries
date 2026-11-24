@@ -15,6 +15,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.TestTerm
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.Extensions.Tests", "BlackwaterSoftware.Extensions.Tests\BlackwaterSoftware.Extensions.Tests.csproj", "{1E142A7C-B86D-4932-BCED-77A4EBFD3138}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TextTrace", "TextTrace", "{5B0FEDEB-DCD5-4F19-8408-8BFF8F7E1EC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.TextTrace.Core", "BlackwaterSoftware.TextTrace.Core\BlackwaterSoftware.TextTrace.Core.csproj", "{36850BD9-18C1-4AD1-9B1E-ED0C4D0D7D04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.TextTrace.Data", "BlackwaterSoftware.TextTrace.Data\BlackwaterSoftware.TextTrace.Data.csproj", "{1F2DF980-D210-464D-83D3-128EB40CA8C3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,9 +51,21 @@ Global
 		{1E142A7C-B86D-4932-BCED-77A4EBFD3138}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1E142A7C-B86D-4932-BCED-77A4EBFD3138}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1E142A7C-B86D-4932-BCED-77A4EBFD3138}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36850BD9-18C1-4AD1-9B1E-ED0C4D0D7D04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36850BD9-18C1-4AD1-9B1E-ED0C4D0D7D04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36850BD9-18C1-4AD1-9B1E-ED0C4D0D7D04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36850BD9-18C1-4AD1-9B1E-ED0C4D0D7D04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F2DF980-D210-464D-83D3-128EB40CA8C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F2DF980-D210-464D-83D3-128EB40CA8C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F2DF980-D210-464D-83D3-128EB40CA8C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F2DF980-D210-464D-83D3-128EB40CA8C3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{36850BD9-18C1-4AD1-9B1E-ED0C4D0D7D04} = {5B0FEDEB-DCD5-4F19-8408-8BFF8F7E1EC4}
+		{1F2DF980-D210-464D-83D3-128EB40CA8C3} = {5B0FEDEB-DCD5-4F19-8408-8BFF8F7E1EC4}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {86A3353D-9758-4D4E-9114-8F105820BF8D}
