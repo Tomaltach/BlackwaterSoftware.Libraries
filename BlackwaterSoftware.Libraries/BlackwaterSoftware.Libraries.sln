@@ -7,19 +7,21 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.IsoCatal
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.CountryCatalog", "BlackwaterSoftware.CountryCatalog\BlackwaterSoftware.CountryCatalog.csproj", "{16C99D10-6FCC-464B-87EC-D03D36422EE8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.Extensions", "BlackwaterSoftware.Extensions\BlackwaterSoftware.Extensions.csproj", "{0785BCDB-D5EA-4B37-8AF8-E947C90BD504}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.Extensions", "BlackwaterSoftware.Extensions\BlackwaterSoftware.Extensions.csproj", "{0785BCDB-D5EA-4B37-8AF8-E947C90BD504}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.CountryCatalog.Tests", "BlackwaterSoftware.CountryCatalog.Tests\BlackwaterSoftware.CountryCatalog.Tests.csproj", "{8E0C286D-3CCB-4A9C-AC31-1699CF30A686}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.CountryCatalog.Tests", "BlackwaterSoftware.CountryCatalog.Tests\BlackwaterSoftware.CountryCatalog.Tests.csproj", "{8E0C286D-3CCB-4A9C-AC31-1699CF30A686}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.TestTerminal", "BlackwaterSoftware.TestTerminal\BlackwaterSoftware.TestTerminal.csproj", "{875A059A-6332-4B6F-97B8-DA57E2833A6C}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.TestTerminal", "BlackwaterSoftware.TestTerminal\BlackwaterSoftware.TestTerminal.csproj", "{875A059A-6332-4B6F-97B8-DA57E2833A6C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.Extensions.Tests", "BlackwaterSoftware.Extensions.Tests\BlackwaterSoftware.Extensions.Tests.csproj", "{1E142A7C-B86D-4932-BCED-77A4EBFD3138}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.Extensions.Tests", "BlackwaterSoftware.Extensions.Tests\BlackwaterSoftware.Extensions.Tests.csproj", "{1E142A7C-B86D-4932-BCED-77A4EBFD3138}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TextTrace", "TextTrace", "{5B0FEDEB-DCD5-4F19-8408-8BFF8F7E1EC4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.TextTrace.Core", "BlackwaterSoftware.TextTrace.Core\BlackwaterSoftware.TextTrace.Core.csproj", "{36850BD9-18C1-4AD1-9B1E-ED0C4D0D7D04}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.TextTrace.Core", "BlackwaterSoftware.TextTrace.Core\BlackwaterSoftware.TextTrace.Core.csproj", "{36850BD9-18C1-4AD1-9B1E-ED0C4D0D7D04}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.TextTrace.Data", "BlackwaterSoftware.TextTrace.Data\BlackwaterSoftware.TextTrace.Data.csproj", "{1F2DF980-D210-464D-83D3-128EB40CA8C3}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.TextTrace.Data", "BlackwaterSoftware.TextTrace.Data\BlackwaterSoftware.TextTrace.Data.csproj", "{1F2DF980-D210-464D-83D3-128EB40CA8C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.PdfEngine", "BlackwaterSoftware.PdfEngine\BlackwaterSoftware.PdfEngine.csproj", "{F2349A42-B189-4090-BAD0-D69E72D1E289}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -59,6 +61,10 @@ Global
 		{1F2DF980-D210-464D-83D3-128EB40CA8C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1F2DF980-D210-464D-83D3-128EB40CA8C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1F2DF980-D210-464D-83D3-128EB40CA8C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2349A42-B189-4090-BAD0-D69E72D1E289}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2349A42-B189-4090-BAD0-D69E72D1E289}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2349A42-B189-4090-BAD0-D69E72D1E289}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2349A42-B189-4090-BAD0-D69E72D1E289}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

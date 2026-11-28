@@ -1,0 +1,52 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <!-- Framework -->
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+
+        <!-- NuGet package metadata -->
+        <PackageId>BlackwaterSoftware.PdfEngine</PackageId>
+        <Version>1.0.0</Version>
+        <Title>BlackwaterSoftware.PdfEngine</Title>
+        <Description>Generic reusable PDF generation framework.</Description>
+        <Authors>Thomas Donegan</Authors>
+        <Company>Blackwater Software</Company>
+        <Product>PdfEngine</Product>
+
+        <!-- Package documentation -->
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageTags>PDF;Document;Generation;Reporting</PackageTags>
+
+        <!-- Package generation -->
+        <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+
+        <!-- Source repository -->
+        <RepositoryType>git</RepositoryType>
+        <!-- Add RepositoryUrl when your remote repository is available -->
+        <!-- <RepositoryUrl>https://github.com/your-org/your-repo</RepositoryUrl> -->
+
+        <!-- Build configuration -->
+        <Deterministic>true</Deterministic>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <DebugType>portable</DebugType>
+        <IncludeSymbols>true</IncludeSymbols>
+        <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Update="README.md" Pack="true" PackagePath="\" />
+
+        <None Update="$(OutputPath)$(AssemblyName).xml" Pack="true" PackagePath="lib/$(TargetFramework)/" Visible="false" />
+    </ItemGroup>
+
+</Project>
