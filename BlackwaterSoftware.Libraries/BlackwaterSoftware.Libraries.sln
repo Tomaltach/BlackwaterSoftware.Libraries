@@ -23,6 +23,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlackwaterSoftware.TextTrac
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.PdfEngine", "BlackwaterSoftware.PdfEngine\BlackwaterSoftware.PdfEngine.csproj", "{F2349A42-B189-4090-BAD0-D69E72D1E289}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackwaterSoftware.Common", "BlackwaterSoftware.Common\BlackwaterSoftware.Common.csproj", "{DACABC2F-2E1F-4058-A351-E5FAEBA0CC9D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -65,6 +67,10 @@ Global
 		{F2349A42-B189-4090-BAD0-D69E72D1E289}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F2349A42-B189-4090-BAD0-D69E72D1E289}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F2349A42-B189-4090-BAD0-D69E72D1E289}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DACABC2F-2E1F-4058-A351-E5FAEBA0CC9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DACABC2F-2E1F-4058-A351-E5FAEBA0CC9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DACABC2F-2E1F-4058-A351-E5FAEBA0CC9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DACABC2F-2E1F-4058-A351-E5FAEBA0CC9D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
